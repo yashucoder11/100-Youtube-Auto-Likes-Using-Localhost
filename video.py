@@ -1,4 +1,4 @@
-from selenium import webdriver #10 gmails each gmail - 10 brand accounts
+from selenium import webdriver  #10 gmails each gmail - 10 brand accounts
 from selenium.webdriver.common.by import By
 from selenium.webdriver.common.keys import Keys
 from selenium.webdriver.support.ui import WebDriverWait
@@ -13,10 +13,11 @@ option.add_experimental_option("debuggerAddress","localhost:9222")
 driver = webdriver.Chrome(options=option)
 time.sleep(2)
 driver.get("https://www.youtube.com/watch?v=jNQXAC9IVRw") #replace with your required url
-time.sleep(4)
+time.sleep(5)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()") #like
+
 time.sleep(3)
 
 #click on id
@@ -32,7 +33,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -48,7 +49,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -64,7 +65,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -80,7 +81,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -96,7 +97,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -112,7 +113,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -128,7 +129,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -144,7 +145,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(2)
 
 #click on id
@@ -160,7 +161,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(2)
 
 #click on id
@@ -177,7 +178,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(2)
 
 #click on id
@@ -193,7 +194,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -209,7 +210,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -225,7 +226,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -241,7 +242,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -257,7 +258,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -273,7 +274,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -289,7 +290,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -305,7 +306,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -321,7 +322,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -338,7 +339,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -354,7 +355,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -370,7 +371,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -386,7 +387,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -402,7 +403,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -418,7 +419,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -434,7 +435,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -450,7 +451,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -466,7 +467,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -482,7 +483,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -499,7 +500,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -515,7 +516,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -531,7 +532,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -547,7 +548,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -563,7 +564,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -579,7 +580,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -595,7 +596,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -611,7 +612,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -627,7 +628,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -643,7 +644,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -661,7 +662,7 @@ time.sleep(3)
 
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -677,7 +678,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -693,7 +694,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -709,7 +710,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -725,7 +726,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -741,7 +742,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -757,7 +758,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -773,7 +774,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -789,7 +790,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -806,7 +807,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -823,7 +824,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -839,7 +840,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -855,7 +856,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -871,7 +872,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -887,7 +888,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -903,7 +904,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -919,7 +920,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -935,7 +936,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -951,7 +952,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -968,7 +969,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -985,7 +986,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -1001,7 +1002,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -1017,7 +1018,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -1033,7 +1034,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -1049,7 +1050,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -1065,7 +1066,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -1081,7 +1082,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -1097,7 +1098,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -1113,7 +1114,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -1129,7 +1130,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -1146,7 +1147,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -1162,7 +1163,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -1178,7 +1179,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -1194,7 +1195,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -1210,7 +1211,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -1226,7 +1227,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -1242,7 +1243,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -1258,7 +1259,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -1274,7 +1275,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -1290,7 +1291,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -1308,7 +1309,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -1324,7 +1325,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -1340,7 +1341,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -1356,7 +1357,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -1372,7 +1373,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -1388,7 +1389,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -1404,7 +1405,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -1420,7 +1421,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -1436,7 +1437,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -1452,7 +1453,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -1469,7 +1470,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -1485,7 +1486,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -1501,7 +1502,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -1517,7 +1518,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -1533,7 +1534,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -1549,7 +1550,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -1565,7 +1566,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -1581,7 +1582,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -1598,7 +1599,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 
 #click on id
@@ -1614,9 +1615,8 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 time.sleep(3)
 
 #like
-driver.find_element_by_xpath("//like-button-view-model//button").click()
+driver.execute_script("document.querySelector('like-button-view-model button').click()")
 time.sleep(3)
 #end > 10th acc - each acc contain 10 brand accs
-
 
 
