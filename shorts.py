@@ -14,7 +14,8 @@ driver = webdriver.Chrome(options=option)
 time.sleep(5)
 driver.get("https://www.youtube.com/shorts/USc22MHu9cU") #replace with your required youtube shorts url
 time.sleep(3)
-
+from selenium.webdriver.common.action_chains import ActionChains; ActionChains(driver).send_keys("k").perform() #pause 
+time.sleep(4)
 #like
 driver.find_element_by_class_name("yt-spec-button-shape-with-label").click()
 time.sleep(3)
